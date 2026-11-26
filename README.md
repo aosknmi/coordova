@@ -1,9 +1,5 @@
 # COORDOVA
 
-<div align="center">
-
-<img src="assets/coordova-logo.png" alt="COORDOVA Logo" width="180" />
-
 ### Precision in Every Coordinate.
 
 **A modern surveying and geospatial computation application.**
