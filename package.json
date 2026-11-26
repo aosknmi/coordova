@@ -1,0 +1,33 @@
+{
+  "name": "coordova",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/domain/surveying/surveying.test.ts && tsx --test src/components/modules/horizontalCurveUi.test.tsx && tsx --test src/components/modules/horizontalCurvePersistence.test.ts && tsx --test src/domain/surveying/horizontalCurveReport.test.ts && tsx --test src/components/modules/levellingUi.test.tsx && tsx --test src/components/modules/levellingPersistence.test.ts && tsx --test src/domain/surveying/levellingReport.test.ts && tsx --test src/domain/surveying/settingOutMath.test.ts && tsx --test src/components/modules/settingOutUi.test.tsx && tsx --test src/components/modules/settingOutPersistence.test.ts && tsx --test src/domain/surveying/settingOutReport.test.ts && tsx --test src/domain/surveying/stage2HighFixes.test.ts"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
